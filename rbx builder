@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chill Dil Game Studio</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0a, #001f1f);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+    }
+
+    h1 {
+      margin-top: 40px;
+      color: #00ffc3;
+      font-size: 40px;
+      text-shadow: 0 0 10px #00ffc3;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .card {
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid #00ffc3;
+      border-radius: 15px;
+      margin: 20px;
+      padding: 20px;
+      width: 250px;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #00ffc3;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00ffc3;
+    }
+
+    button {
+      background: #00ffc3;
+      color: black;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: white;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      font-size: 14px;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🎮 Chill Dil Game Studio</h1>
+
+<div class="container">
+
+  <div class="card">
+    <h2>🚀 Create Your Game</h2>
+    <p>Send your Roblox game idea and I will build it</p>
+    <button onclick="window.location.href='YOUR_FORM_LINK_HERE'">
+      Submit Idea
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>💻 Services</h2>
+    <p>Game Building<br>Scripting<br>Map Design</p>
+  </div>
+
+  <div class="card">
+    <h2>🔒 Safe Work</h2>
+    <p>You keep ownership. I build your game safely 🤝</p>
+  </div>
+
+  <div class="card">
+    <h2>🔥 Projects</h2>
+    <p>Coming Soon 👀</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Chill Dil Studio
+</footer>
+
+</body>
+</html>
